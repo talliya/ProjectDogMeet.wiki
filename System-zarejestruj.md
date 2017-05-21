@@ -1,0 +1,2 @@
+Aby założyć konto, kiedy znajdujemy się na głównej stronie należy kliknąć w przycisk register.
+Następnie uzupełniamy w kolejności: nazwę użytkownika, hasło, imię, nazwisko oraz numer telefonu, po czym ponownie wciskamy przycisk register. Jeżeli wykonaliśmy wszystko poprawnie - nasze konto zostało założone.
