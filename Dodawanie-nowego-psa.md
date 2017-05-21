@@ -1,0 +1,1 @@
+Aby dodać psa, należy się zalogować. Jeżeli jesteśmy zalogowani, klikamy w przycisk "Add dog". Widzimy tam 12 pól do uzupełnienia o swoim psie. Po poprawnym wypełnieniu klikamy przycisk "Add".
