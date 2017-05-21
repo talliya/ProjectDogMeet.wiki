@@ -1,0 +1,1 @@
+Aby zalogować się do aplikacji, będąc w głównym ekranie należy wcisnąć przycisk login. Wyświetlą nam się dwa pola, w pierwsze z nich należy wpisać login, który podaliśmy przy rejestracji, natomiast w drugie pole hasło. Po uzupełnieniu pól należy ponownie wcisnąć przycisk login.
